@@ -195,8 +195,7 @@
     gap: var(--Button-icon-gap, 5px);
 }
 
-
 .Button--outline {
     background: transparent;
-    border:2px solid rgb(79 66 182);
+    border: 2px solid rgb(79 66 182);
 }

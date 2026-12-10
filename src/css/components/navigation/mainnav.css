@@ -52,9 +52,9 @@
 @media (width < 1050px) {
     .MainNav-link {
         padding: 1.4rem;
-     }
+    }
 
-     .MainNav-link.is-dropdown::after {
+    .MainNav-link.is-dropdown::after {
         border: 5px solid transparent;
         border-left-color: currentcolor;
         content: '';
@@ -64,13 +64,13 @@
         right: 10px;
         top: 50%;
         transform: translateY(-50%);
-     }
+    }
 
-     .MainNav-link.is-dropdown.is-active::after {
+    .MainNav-link.is-dropdown.is-active::after {
         right: 13px;
         top: 60%;
         transform: translateY(-50%) rotate(90deg);
-     }
+    }
 }
 
 @media (--m-lg) {
@@ -78,5 +78,4 @@
         flex-direction: row;
         margin: 0;
     }
-
 }

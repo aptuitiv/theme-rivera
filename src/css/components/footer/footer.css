@@ -112,5 +112,4 @@
     .Footer-attribution a:not(:first-child) {
         border-left: 1px solid var(--FooterNav-border-color);
     }
-
 }
